@@ -18,7 +18,7 @@ Abrimos una app que se anunciaba en Facebook con el nombre de Xuper TV, grabamos
 |---|---|---|
 | [`anuncios.csv`](datos/anuncios.csv) | Anuncios activos en Bolivia con el nombre Xuper TV, uno por fila (16-dic-2026, 12:28) | 72 |
 | [`anuncios_manana.csv`](datos/anuncios_manana.csv) | Conteo por página de la mañana del mismo día | 6 |
-| [`dominios.csv`](datos/dominios.csv) | Direcciones de las páginas trampa, con su fecha de registro | 62 |
+| [`dominios.csv`](datos/dominios.csv) | Direcciones de las páginas trampa, con su fecha de registro | 64 |
 | [`muestras_apk.csv`](datos/muestras_apk.csv) | Huellas digitales de las apps analizadas | 6 |
 | [`permisos.csv`](datos/permisos.csv) | Permisos que pide el programa, en palabras comunes | 59 |
 | [`ordenes.csv`](datos/ordenes.csv) | Órdenes que el programa entiende a distancia | 56 |

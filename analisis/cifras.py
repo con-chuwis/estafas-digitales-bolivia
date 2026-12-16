@@ -17,7 +17,7 @@ C = {
  "páginas con fecha de creación": (len(con_fecha), 8), "creadas el 15 o 16 de diciembre": (sum(f >= "2026-12-15" for f in con_fecha), 7),
  "páginas sin seguidores": (sum(r["seguidores_pagina"] == "0" for r in pag), 9),
  "anuncios contados en la mañana": (sum(int(r["anuncios_activos"]) for r in man), 153),
- "direcciones de la familia de Ratito": (len(ratito), 55), "que respondían el 16 de diciembre": (sum(r["estado_hoy"].startswith("responde 200") for r in ratito), 42),
+ "direcciones de la familia de Ratito": (len(ratito), 57), "que respondían el 16 de diciembre": (sum(r["estado_hoy"].startswith("responde 200") for r in ratito), 42),
  "registradas el 12 de diciembre": (sum(r["registro"] == "2026-12-12" for r in dom), 15),
  "permisos del programa": (len(lee("permisos")), 59), "órdenes del programa": (len(ordenes), 56),
  "órdenes que ya tenía PlayPraetor": (sum(r["esta_en_playpraetor_2025"].startswith("si") for r in ordenes), 51),
