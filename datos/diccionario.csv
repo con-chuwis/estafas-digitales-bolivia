@@ -1,0 +1,179 @@
+tabla,columna,que_es
+anuncios,id_biblioteca,Identificador del anuncio en la Biblioteca de Meta
+anuncios,pagina,Página de Facebook que lo publica
+anuncios,inicio,Día en que empezó el anuncio
+anuncios,agente,"Número de vendedor, si se conoce el destino final"
+anuncios,destino,"Enlace del anuncio, desactivado"
+anuncios,texto_corto,Comienzo del texto del anuncio
+anuncios,captura_hora,"Momento de la captura, hora boliviana"
+anuncios,destino_final,"Página a la que llega el enlace, si se abrió"
+anuncios,dominio_visible,Dirección que muestra el anuncio
+anuncios,promete_888_bs,Si promete una recompensa de 888 bolivianos
+anuncios,titulo,Título de la página o del anuncio
+anuncios,id_pagina,Identificador de la página en Meta
+anuncios,pagina_creada,Fecha de creación de la página según Meta (UTC)
+anuncios,seguidores_pagina,Seguidores de la página
+anuncios,versiones,Versiones del anuncio
+anuncios,plataformas,Dónde se muestra
+anuncios,formato,Imagen o video
+anuncios,creativo,Huella de la imagen del anuncio
+anuncios,consulta,Búsqueda con la que apareció
+anuncios,url,Enlace a la fuente
+anuncios,nivel,"A, documento o dato primario o evidencia propia; B, prensa o empresa que cita; C, indicio"
+anuncios_manana,fecha_captura,Día de la captura
+anuncios_manana,pais,País
+anuncios_manana,anuncios_activos,Anuncios activos de la página
+anuncios_manana,pagina_anunciante,Página de Facebook
+anuncios_manana,id_biblioteca_ejemplo,"Un anuncio de la página, como ejemplo"
+anuncios_manana,inicio,Día en que empezó el anuncio
+anuncios_manana,destino,"Enlace del anuncio, desactivado"
+anuncios_manana,termina_en,Página a la que llega
+anuncios_manana,agente,"Número de vendedor, si se conoce el destino final"
+anuncios_manana,estado_del_ejemplo_12h40,Qué pasó con el ejemplo dos horas después
+anuncios_manana,nota,Aclaración
+dominios,dominio,"Dirección, desactivada"
+dominios,registro,Día en que se registró
+dominios,registrador,Empresa que la vendió
+dominios,marca,Nombre que muestra la página
+dominios,familia,Familia del programa o de las páginas
+dominios,papel,Para qué sirve en la cadena
+dominios,servidores_de_nombres,Pareja de servidores de Cloudflare
+dominios,visitado,Si se abrió la página
+dominios,evidencia,En qué se apoya
+dominios,nivel,"A, documento o dato primario o evidencia propia; B, prensa o empresa que cita; C, indicio"
+dominios,registro_hora_utc,Hora exacta del registro (UTC)
+dominios,estado_hoy,Si respondía el 16 de diciembre
+dominios,titulo,Título de la página o del anuncio
+dominios,google_bloquea,Si Chrome mostraba una advertencia
+dominios,primera_vez,Primera copia pública conocida
+dominios,fuente,Quién lo publicó
+muestras_apk,archivo,Archivo del programa donde está
+muestras_apk,papel,Para qué sirve en la cadena
+muestras_apk,sha256,Huella digital del archivo
+muestras_apk,bytes,Tamaño
+muestras_apk,campaña,Número de vendedor
+muestras_apk,que_es,Qué es
+permisos,permiso,Nombre técnico
+permisos,en_palabras,Qué permite
+permisos,para_que_puede_usarse,Para qué puede usarse
+permisos,gravedad,"alta, media o baja, a nuestro criterio"
+permisos,grupo,Grupo
+permisos,como_se_sabe,"visto (grabado), leido (en el código) o no_hallado"
+ordenes,orden,Nombre de la orden en el código
+ordenes,que_hace,Qué hace
+ordenes,grupo,Grupo
+ordenes,archivo,Archivo del programa donde está
+ordenes,esta_en_playpraetor_2025,Si Cleafy la publicó para PlayPraetor en 2025
+ordenes,como_se_sabe,"visto (grabado), leido (en el código) o no_hallado"
+ordenes,nota,Aclaración
+pantallas_falsas,archivo,Archivo del programa donde está
+pantallas_falsas,imita,Qué imita
+pantallas_falsas,idioma_visible,Idioma de la pantalla
+pantallas_falsas,idioma_comentarios,Idioma de las notas internas
+pantallas_falsas,texto_visible,Texto que ve la víctima
+pantallas_falsas,traduccion,Traducción
+pantallas_falsas,captura_dato,Qué dato busca
+pantallas_falsas,nota,Aclaración
+apps_vigiladas,app,App
+apps_vigiladas,paquete,Nombre técnico de la app
+apps_vigiladas,tipo,Clase
+apps_vigiladas,que_hace_el_codigo,Qué hace el programa con ella
+apps_vigiladas,origen_de_la_lista,Si viene en el código o la manda el servidor
+apps_vigiladas,archivo,Archivo del programa donde está
+apps_vigiladas,como_se_sabe,"visto (grabado), leido (en el código) o no_hallado"
+apps_vigiladas,nota,Aclaración
+pistas_autoria,pista,Pista
+pistas_autoria,que_se_observa,Qué se observa
+pistas_autoria,que_sugiere,Qué sugiere
+pistas_autoria,otra_explicacion,Qué más podría explicarla
+pistas_autoria,fuerza,"alta, media o baja, a nuestro criterio"
+pistas_autoria,archivo,Archivo del programa donde está
+relato_y_codigo,lo_que_contaron,Qué contaron
+relato_y_codigo,casos,Relatos que lo cuentan
+relato_y_codigo,n_casos,Cuántos son
+relato_y_codigo,lo_que_hay_en_el_codigo,Qué hay en el programa
+relato_y_codigo,archivo,Archivo del programa donde está
+relato_y_codigo,como_se_sabe,"visto (grabado), leido (en el código) o no_hallado"
+relato_y_codigo,coincide,"si, parcial o no"
+relato_y_codigo,nota,Aclaración
+casos_ola,id,"Identificador del relato, igual en casos_ola y casos_ola_ruta"
+casos_ola,fecha_hecho,Cuándo ocurrió
+casos_ola,fecha_publicacion,Cuándo se publicó
+casos_ola,departamento,"Departamento, o no_dice"
+casos_ola,municipio,"Municipio, o no_dice"
+casos_ola,perfil,"Quién es, sin nombre"
+casos_ola,gancho,"Cómo empezó, según la víctima"
+casos_ola,senal_que_noto,Qué notó en el celular
+casos_ola,monto_bs,Bolivianos perdidos. Vacío si no se publicó
+casos_ola,minutos,Cuánto tardó
+casos_ola,transferencias,Número de transferencias
+casos_ola,app_mencionada,App que nombra el relato
+casos_ola,fuente,Quién lo publicó
+casos_ola,url,Enlace a la fuente
+casos_ola,nivel,"A, documento o dato primario o evidencia propia; B, prensa o empresa que cita; C, indicio"
+casos_ola,nuevo,Si se agregó entre el 14 y el 16 de diciembre
+casos_ola_ruta,id,"Identificador del relato, igual en casos_ola y casos_ola_ruta"
+casos_ola_ruta,montos_por_transferencia,Bolivianos de cada transferencia
+casos_ola_ruta,destinos,Número de cuentas que recibieron
+casos_ola_ruta,lugar_destino,Si la cuenta estaba en otra ciudad
+casos_ola_ruta,banco_destino,Si era el mismo banco u otro
+casos_ola_ruta,encaja_con_control_del_celular,Si el relato es compatible con un celular controlado a distancia. Encajar no es probar
+casos_ola_ruta,dice_que_instalo_app,Si dice que instaló una app
+casos_ola_ruta,dice_que_no_instalo_ni_abrio_enlaces,Si lo niega
+casos_ola_ruta,nota,Aclaración
+cronologia,fecha,Fecha (AAAA-MM-DD o AAAA-MM)
+cronologia,hecho,Qué pasó
+cronologia,tipo,Clase
+cronologia,fuente,Quién lo publicó
+cronologia,url,Enlace a la fuente
+cronologia,nivel,"A, documento o dato primario o evidencia propia; B, prensa o empresa que cita; C, indicio"
+ia_evidencias,afirmacion,Afirmación
+ia_evidencias,a_favor_o_en_contra,Sentido de la evidencia
+ia_evidencias,que_mide,Qué mide en realidad
+ia_evidencias,fuente,Quién lo publicó
+ia_evidencias,url,Enlace a la fuente
+ia_evidencias,fecha,Fecha (AAAA-MM-DD o AAAA-MM)
+ia_evidencias,nivel,"A, documento o dato primario o evidencia propia; B, prensa o empresa que cita; C, indicio"
+ia_evidencias,cita_textual,Frase o código original
+linea_kits,anio,Año
+linea_kits,familia,Familia del programa o de las páginas
+linea_kits,donde,Países
+linea_kits,rasgo,Qué lo distingue
+linea_kits,fuente,Quién lo publicó
+linea_kits,url,Enlace a la fuente
+linea_kits,nivel,"A, documento o dato primario o evidencia propia; B, prensa o empresa que cita; C, indicio"
+incidentes_mundiales,fecha,Fecha (AAAA-MM-DD o AAAA-MM)
+incidentes_mundiales,caso,Caso
+incidentes_mundiales,pais_o_actor,País o grupo al que se atribuye
+incidentes_mundiales,monto_usd,Dólares
+incidentes_mundiales,como_entraron,Cómo empezó
+incidentes_mundiales,que_se_parece,En qué se parece a lo que pasa en Bolivia
+incidentes_mundiales,que_no,En qué no
+incidentes_mundiales,fuente,Quién lo publicó
+incidentes_mundiales,url,Enlace a la fuente
+incidentes_mundiales,nivel,"A, documento o dato primario o evidencia propia; B, prensa o empresa que cita; C, indicio"
+terreno,indicador,Indicador
+terreno,valor,Valor
+terreno,unidad,Unidad
+terreno,periodo,Periodo
+terreno,que_mide,Qué mide en realidad
+terreno,comparacion,Cómo se compara
+terreno,fuente,Quién lo publicó
+terreno,url,Enlace a la fuente
+terreno,nivel,"A, documento o dato primario o evidencia propia; B, prensa o empresa que cita; C, indicio"
+medidas,nivel_de_esfuerzo,"Si exige una ley, un reglamento o ningún cambio"
+medidas,medida,Medida
+medidas,eslabon,Tramo de la cadena que toca
+medidas,quien,Quién puede hacerlo
+medidas,evidencia,En qué se apoya
+medidas,pais,País
+medidas,resultado,Qué resultado se midió
+medidas,que_deja_pasar,Qué no resuelve
+medidas,url,Enlace a la fuente
+medidas,nivel,"A, documento o dato primario o evidencia propia; B, prensa o empresa que cita; C, indicio"
+normas,norma,Norma
+normas,articulo,Artículo
+normas,texto_textual,Texto de la norma
+normas,que_implica,"Qué implica, en nuestra lectura"
+normas,vigente,Si está vigente
+normas,url,Enlace a la fuente

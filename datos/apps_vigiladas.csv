@@ -1,0 +1,24 @@
+app,paquete,tipo,que_hace_el_codigo,origen_de_la_lista,archivo,como_se_sabe,nota
+Atomic Wallet,io.atomicwallet,cartera de criptomonedas,Reconoce la app y registra lo que se escribe en el campo de clave,codigo,sources/wbe/ahwaj/dwkl/C2786.java:1310,leido,
+Bitpie,com.bitpie,cartera de criptomonedas,Reconoce la app y registra lo que se escribe en el campo de clave,codigo,sources/wbe/ahwaj/dwkl/C2786.java:1507,leido,
+MetaMask,io.metamask,cartera de criptomonedas,Reconoce la app y registra lo que se escribe en el campo de clave,codigo,sources/wbe/ahwaj/dwkl/C2786.java:3722,leido,
+CoolWallet,com.coolbitx.cwsapp,cartera de criptomonedas,Reconoce la app y registra lo que se escribe en el campo de clave,codigo,sources/wbe/ahwaj/dwkl/C2786.java:3751,leido,
+TokenPocket,vip.mytokenpocket y com.tokenbank,cartera de criptomonedas,Reconoce la app y registra lo que se escribe en el campo de clave,codigo,"sources/wbe/ahwaj/dwkl/C2786.java:3803, 6368, 7051 y 8716",leido,
+Exodus,exodusmovement.exodus,cartera de criptomonedas,Reconoce la app y registra lo que se escribe en el campo de clave,codigo,sources/wbe/ahwaj/dwkl/C2786.java:4318,leido,
+Tonkeeper,com.ton_keeper y com.tonapps.tonkeeper,cartera de criptomonedas,Reconoce la app y registra lo que se escribe en el campo de clave,codigo,sources/wbe/ahwaj/dwkl/C2786.java:4377,leido,
+Bitget Wallet (BitKeep),com.bitkeep.wallet,cartera de criptomonedas,Reconoce la app y registra lo que se escribe en el campo de clave,codigo,sources/wbe/ahwaj/dwkl/C2786.java:4408,leido,
+Cartera no identificada,com.smartblockchain.wallet,cartera de criptomonedas,Reconoce la app y registra lo que se escribe en el campo de clave,codigo,sources/wbe/ahwaj/dwkl/C2786.java:4527,leido,No sabemos qué empresa la publica
+Solflare,com.solflare.mobile,cartera de criptomonedas,Reconoce la app y registra lo que se escribe en el campo de clave,codigo,sources/wbe/ahwaj/dwkl/C2786.java:4691,leido,
+SafePal,io.safepal.wallet y io.safepal.safepalapp,cartera de criptomonedas,Reconoce la app y registra lo que se escribe en el campo de clave,codigo,sources/wbe/ahwaj/dwkl/C2786.java:4732,leido,
+BitPay,com.bitpay.wallet,cartera de criptomonedas,Reconoce la app y registra lo que se escribe en el campo de clave,codigo,sources/wbe/ahwaj/dwkl/C2786.java:5811,leido,
+imToken,im.token.app,cartera de criptomonedas,Reconoce la app y registra lo que se escribe en el campo de clave,codigo,sources/wbe/ahwaj/dwkl/C2786.java:5966,leido,
+Trust Wallet,com.wallet.crypto.trustapp,cartera de criptomonedas,Reconoce la app y registra lo que se escribe en el campo de clave,codigo,sources/wbe/ahwaj/dwkl/C2786.java:6555,leido,
+Coinbase Wallet,org.toshi,cartera de criptomonedas,Reconoce la app y registra lo que se escribe en el campo de clave,codigo,sources/wbe/ahwaj/dwkl/C2786.java:7006,leido,
+Xaman (XUMM),com.xrpllabs.xumm,cartera de criptomonedas,Reconoce la app y registra lo que se escribe en el campo de clave,codigo,sources/wbe/ahwaj/dwkl/C2786.java:7346,leido,
+Bitfinex,com.bitfinex.mobileapp,bolsa de criptomonedas,Reconoce la app y registra lo que se escribe en el campo de clave,codigo,sources/wbe/ahwaj/dwkl/C2786.java:7516,leido,
+Crypto.com u otra con el mismo nombre de paquete,com.crypto.multiwallet,cartera de criptomonedas,La reconoce por el nombre de su pantalla,codigo,sources/wbe/ahwaj/dwkl/AbstractC2715.java:267 y 293,leido,El nombre comercial se infiere del paquete
+Zelcore,com.zelcash.zelcore,cartera de criptomonedas,La reconoce por el nombre de su pantalla,codigo,sources/wbe/ahwaj/dwkl/AbstractC2715.java:267 y 293,leido,
+Apps de bancos y billeteras móviles,ninguno en el código,banca,El teléfono sube su lista de apps y el servidor responde cuáles tapar y en cuáles registrar claves,servidor,"sources/wbe/ahwaj/dwkl/C2772.java:1469, 1513 y 1546; sources/wbe/ahwaj/dwkl/C2725.java:7131-7228",leido,"No hay ningún banco, ni boliviano ni de otro país, escrito en el código. No consultamos el servidor, así que no sabemos qué bancos están en su lista"
+Google Play y Play Protect,com.android.vending,protección,Saca a la persona de la pantalla o la desactiva,codigo,sources/wbe/ahwaj/dwkl/C2786.java:889; sources/wbe/ahwaj/dwkl/C2806.java:2357; resources/assets/langs.json,leido,
+"Antivirus y limpiadores (Kaspersky, McAfee y otros)","com.kms.free, com.wsandroid.suite y otros",protección,Regresa al inicio si se los abre,codigo,resources/assets/langs.json (reglas 004 y 037),leido,
+Ajustes del teléfono,varía por marca,protección,"Regresa al inicio si se abre la ficha de la app, la desinstalación, la detención forzada o el restablecimiento de fábrica",codigo,resources/assets/langs.json; sources/wbe/ahwaj/dwkl/AbstractC2736.java:4425-5971,leido,"Tiene guiones propios para Samsung, Xiaomi, vivo, OPPO, Motorola, Tecno y otras marcas"

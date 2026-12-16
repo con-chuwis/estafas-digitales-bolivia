@@ -1,0 +1,60 @@
+permiso,en_palabras,para_que_puede_usarse,gravedad,grupo,como_se_sabe
+android.permission.ACCESS_BACKGROUND_LOCATION,Ver la ubicación aunque la app no esté abierta,"Saber dónde está el teléfono. No hallamos código que la envíe y faltan los permisos de ubicación que debe acompañar, así que por sí solo no sirve",baja,ubicación,leido
+android.permission.ACCESS_NETWORK_STATE,Saber si hay internet y de qué tipo,Informar al operador si el teléfono está conectado,baja,conexión,leido
+android.permission.ACCESS_NOTIFICATION_POLICY,"Cambiar el modo ""No molestar""",Silenciar el teléfono para que no se oigan los avisos,media,avisos y sonido,inferido
+android.permission.ACCESS_WIFI_STATE,Ver el estado del wifi,Informar al operador sobre la conexión,baja,conexión,leido
+android.permission.BATTERY_STATS,Leer estadísticas de batería,Android no lo concede a apps normales,baja,no se concede,leido
+android.permission.BIND_DEVICE_ADMIN,Nombre reservado al sistema para vincular administradores,"Está mal pedido. Es un candado del sistema, no un permiso que una app reciba. Ser administrador se pide en otra pantalla",baja,no se concede,leido
+android.permission.CAMERA,Usar la cámara,El código tiene órdenes para encender la cámara delantera o trasera y enviar las imágenes,alta,cámara y micrófono,leido
+android.permission.CAPTURE_VIDEO_OUTPUT,Capturar la salida de video del sistema,Android no lo concede a apps normales,baja,no se concede,leido
+android.permission.CHANGE_NETWORK_STATE,Cambiar la conexión de red,No hallamos una orden que corte internet,baja,conexión,leido
+android.permission.CHANGE_WIFI_STATE,Encender o apagar el wifi,No hallamos una orden que corte internet,baja,conexión,leido
+android.permission.DISABLE_KEYGUARD,Quitar el bloqueo de pantalla si no tiene clave,Ayudar a entrar al teléfono bloqueado,media,pantalla,inferido
+android.permission.FOREGROUND_SERVICE,Mantener un servicio en marcha,Seguir funcionando cuando la persona usa otra cosa,media,seguir activo,leido
+android.permission.FOREGROUND_SERVICE_DATA_SYNC,Mantener en marcha el envío de datos,Seguir funcionando cuando la persona usa otra cosa,baja,seguir activo,leido
+android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK,Mantener en marcha la reproducción de sonido,Reproduce un audio para que el sistema no lo cierre,media,seguir activo,leido
+android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION,Mantener en marcha la captura de pantalla,Seguir enviando la pantalla,alta,pantalla,leido
+android.permission.FOREGROUND_SERVICE_SPECIAL_USE,Mantener en marcha un servicio de otro tipo,Seguir funcionando. Aparece dos veces en el archivo,baja,seguir activo,leido
+android.permission.GET_ACCOUNTS,Ver las cuentas registradas en el teléfono,Saber qué correos tiene la persona. No hallamos código que las envíe,media,datos personales,inferido
+android.permission.GET_PACKAGE_SIZE,Ver cuánto ocupan las apps,Complemento de la lista de apps,baja,apps instaladas,inferido
+android.permission.INTERNAL_SYSTEM_WINDOW,Dibujar ventanas propias del sistema,Android no lo concede a apps normales,baja,no se concede,leido
+android.permission.INTERNET,Conectarse a internet,Recibir órdenes y enviar datos,media,conexión,leido
+android.permission.KILL_BACKGROUND_PROCESSES,Cerrar otras apps que están en segundo plano,Puede estorbar a otras apps. No hallamos una orden dedicada,media,apps instaladas,inferido
+android.permission.MANAGE_EXTERNAL_STORAGE,Acceso a todos los archivos,Leer fotos y documentos. El código sube fotos y puede borrar la más reciente,alta,datos personales,leido
+android.permission.POST_NOTIFICATIONS,Mostrar avisos,Mostrar un aviso falso con el nombre de otra app,media,avisos y sonido,leido
+android.permission.QUERY_ALL_PACKAGES,Ver todas las apps instaladas,"Enviar la lista al servidor, que responde cuáles vigilar o tapar",alta,apps instaladas,leido
+android.permission.READ_CALL_LOG,Leer el registro de llamadas,No hallamos código que lo envíe,media,datos personales,inferido
+android.permission.READ_EXTERNAL_STORAGE,Leer archivos y fotos,Subir fotos. Aparece dos veces en el archivo,media,datos personales,leido
+android.permission.READ_MEDIA_AUDIO,Leer audios guardados,No hallamos código que los envíe,baja,datos personales,inferido
+android.permission.READ_MEDIA_IMAGES,Leer las fotos,"Subir fotos del álbum, por ejemplo capturas con claves",alta,datos personales,leido
+android.permission.READ_MEDIA_VIDEO,Leer los videos,No hallamos código que los envíe,media,datos personales,inferido
+android.permission.READ_PHONE_STATE,Leer datos de la línea y del teléfono,Identificar el equipo,media,datos personales,inferido
+android.permission.READ_SMS,Leer los mensajes de texto,"Leer los últimos 50 mensajes y enviarlos, también los códigos del banco",alta,mensajes,leido
+android.permission.RECEIVE_USER_PRESENT,Saber cuándo se desbloquea el teléfono,Nombre que no existe como permiso en Android. Sin efecto,baja,no se concede,leido
+android.permission.RECORD_AUDIO,Usar el micrófono,"Permitiría grabar audio, pero no hallamos código que lo use en esta versión",media,cámara y micrófono,no_hallado
+android.permission.REORDER_TASKS,Traer una app al frente,Poner una app delante de la otra,media,pantalla,inferido
+android.permission.REQUEST_COMPANION_RUN_IN_BACKGROUND,Funcionar en segundo plano,Seguir activo,baja,seguir activo,inferido
+android.permission.REQUEST_COMPANION_USE_DATA_IN_BACKGROUND,Usar datos en segundo plano,Seguir conectado,baja,seguir activo,inferido
+android.permission.REQUEST_DELETE_PACKAGES,Pedir que se desinstale una app,"Pedir que se quiten otras apps, o quitarse a sí mismo al terminar",media,apps instaladas,leido
+android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS,Pedir que el ahorro de batería no lo cierre,Seguir activo,media,seguir activo,leido
+android.permission.RESTART_PACKAGES,Cerrar otras apps (permiso antiguo),Sin efecto propio en teléfonos actuales,baja,no se concede,inferido
+android.permission.SCHEDULE_EXACT_ALARM,Programar tareas a una hora exacta,Volver a activarse,baja,seguir activo,inferido
+android.permission.SEND_SMS,Enviar mensajes de texto,"Permitiría enviar SMS, pero no hallamos código que lo haga en esta versión",media,mensajes,no_hallado
+android.permission.SYSTEM_ALERT_WINDOW,Dibujar encima de otras apps,Poner pantallas falsas encima de lo que la persona está viendo,alta,pantalla,leido
+android.permission.SYSTEM_OVERLAY_WINDOW,Nombre que no existe como permiso en Android,Sin efecto,baja,no se concede,leido
+android.permission.TURN_SCREEN_ON,Encender la pantalla,El código tiene una orden para encender la pantalla,media,pantalla,leido
+android.permission.USES_POLICY_FORCE_LOCK,Nombre que no existe como permiso en Android,Sin efecto,baja,no se concede,leido
+android.permission.USE_EXACT_ALARM,Programar tareas a una hora exacta,Volver a activarse,baja,seguir activo,inferido
+android.permission.VIBRATE,Hacer vibrar el teléfono,Sin riesgo propio,baja,avisos y sonido,inferido
+android.permission.WAKE_LOCK,Evitar que el teléfono se duerma,Seguir trabajando con la pantalla apagada,media,seguir activo,leido
+android.permission.WRITE_EXTERNAL_STORAGE,Escribir y borrar archivos,Guardar o borrar archivos. Aparece dos veces en el archivo,media,datos personales,leido
+android.permission.WRITE_SMS,Escribir en los mensajes (permiso antiguo),Permiso retirado. Desde Android 4.4 solo la app de SMS elegida por la persona puede modificar mensajes. No hallamos código que borre u oculte SMS,baja,no se concede,leido
+com.android.launcher.permission.INSTALL_SHORTCUT,Crear accesos directos en la pantalla de inicio,Poner un icono. Permiso de versiones viejas de Android,baja,icono,inferido
+com.android.launcher.permission.READ_SETTINGS,Leer la configuración de la pantalla de inicio,Saber cómo está ordenada. Permiso de versiones viejas de Android,baja,icono,inferido
+com.android.launcher.permission.UNINSTALL_SHORTCUT,Quitar accesos directos,Quitar un icono. Permiso de versiones viejas de Android,baja,icono,inferido
+com.android.launcher.permission.WRITE_SETTINGS,Cambiar la configuración de la pantalla de inicio,Cambiar iconos. Permiso de versiones viejas de Android,baja,icono,inferido
+com.android.launcher2.permission.READ_SETTINGS,Leer la configuración de la pantalla de inicio,"Igual que el anterior, para otra versión de la pantalla de inicio",baja,icono,inferido
+com.android.launcher2.permission.WRITE_SETTINGS,Cambiar la configuración de la pantalla de inicio,"Igual que el anterior, para otra versión de la pantalla de inicio",baja,icono,inferido
+com.android.launcher3.permission.READ_SETTINGS,Leer la configuración de la pantalla de inicio,"Igual que el anterior, para otra versión de la pantalla de inicio",baja,icono,inferido
+com.android.launcher3.permission.WRITE_SETTINGS,Cambiar la configuración de la pantalla de inicio,"Igual que el anterior, para otra versión de la pantalla de inicio",baja,icono,inferido
+com.sownldpkfn.csqigy.xxtxyez.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,Permiso propio de la app,Lo agrega una librería común de Android para avisos internos. No da acceso a nada de la persona,baja,propio de la app,leido

@@ -1,0 +1,7 @@
+archivo,papel,sha256,bytes,campaña,que_es
+entrada/XuperTV-7.2.54.apk,cargador,c20a9444c960a8cf516767636172463c60ec130d3b1c80abf9659d639a2255fa,28282989,10024,La app que se baja del anuncio. Trae el troyano cifrado y escondido detrás de imágenes
+entrada/XuperTV-camp10015.apk,cargador,aa6319c6976c3aed982f4f95b9510f509d935a870e54f327d40c9537d4bc7b5b,28282901,10015,La misma app bajada de otro anuncio. 136 de sus 140 archivos internos son idénticos a los de la anterior
+entrada/payload2.apk,troyano,c866586e8639cdbe10c49a388f52d348d12d62a3af6850b97a0ffa24e1cd911c,14471741,10024,"El segundo programa, que queda instalado. Sus huellas md5 y sha1 son c3f98cbdfe8ab0871db2415b796f490d y 09a4897694d3bb6909675da2853fa68d11cb4969"
+payload2.apk > assets/base,código del troyano,14c6c0b3a41834aba3135f4d08bb2460175c71c704d1a4adda4f821f86880686,4265340,10024,"Parte principal del programa, que se carga al abrirlo"
+payload2.apk > assets/force.zip,avisos falsos,2d8abb17eb880fdfd813c13bedbf36abcf3abd446536d8d335179c28b0786173,409502,no aplica,Aviso de mantenimiento en 9 idiomas
+(los dos cargadores) > classes.dex,arranque,8dd90e6ab1cc7575275471da3cccd8df4f9ce64731f052004e7d3a6f4b71c8b0,6528,las dos,Idéntico en los dos. Solo sabe descifrar y cargar lo escondido

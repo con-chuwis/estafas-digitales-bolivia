@@ -1,0 +1,29 @@
+id,montos_por_transferencia,destinos,lugar_destino,banco_destino,encaja_con_control_del_celular,dice_que_instalo_app,dice_que_no_instalo_ni_abrio_enlaces,nota
+C024,1000,1,Santa Cruz,otro banco,si,si,no,El titular vive en Santa Cruz; se pidió congelar la cuenta
+C019,1170,1,,no_dice,si,si,no,La víctima publicó los datos de la cuenta receptora
+C020,1135,1,,otra billetera o la misma,si,si,no,Salió por un QR desde la billetera
+C021,,,,no_dice,si,si,no,
+C008,,,,no_dice,si,no_dice,no,
+C016,16900;20000,1,,otro banco,si,no_dice,no,"De dos bancos a una sola cuenta, de una mujer"
+C006,,,,no_dice,sin_dato,no_dice,no,
+C015,,1,,otro banco,si,no_dice,no,Recuperó el dinero con un seguro
+C004,,1,Beni,otro banco,si,no_dice,no,La víctima averiguó el nombre; seguir el caso le costaría más que lo robado
+C011,73600,1,,no_dice,sin_dato,no_dice,si,Un solo giro por encima de Bs 69.600
+C009,51000;49000,,,no_dice,sin_dato,no_dice,no,
+C012,,,,no_dice,si,no_dice,no,
+C013,,,,no_dice,si,no_dice,no,
+C010,,,,no_dice,si,si,no,Lo instalado fue una supuesta actualización
+C014,60000;31000,2,,otro banco,sin_dato,no_dice,no,Cuentas de dos personas de 20 y 21 años
+C001,49750;6419,2,,no_dice,sin_dato,no_dice,si,Aparecen varios titulares; la nota no dice cuántos
+C002,35222,1,,no_dice,no,no_dice,si,"Mismo titular receptor que C003, en otra cuenta"
+C003,,1,La Paz,no_dice,sin_dato,no_dice,si,"Mismo titular receptor que C002, en otra cuenta"
+C005,,,,no_dice,si,si,no,
+C017,,2,,mismo banco,no,no_dice,no,Al menos dos giros a cuentas del mismo banco
+C018,,,,no_dice,sin_dato,no_dice,no,
+T017,,,,no_dice,sin_dato,no_dice,no,
+T018,,,,no_dice,si,no_dice,no,
+N01,,1,El Alto,otro banco,sin_dato,no_dice,si,Desde dos cuentas a una tercera persona
+N02,64000;5600,,,no_dice,sin_dato,no_dice,no,Tenía Bs 93.480; salió exactamente el límite de Bs 69.600
+N03,16000,1,,otro banco,sin_dato,no_dice,no,
+N04,,,,no_dice,sin_dato,no_dice,no,
+N05,,,otro departamento,no_dice,sin_dato,no_dice,no,
