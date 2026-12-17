@@ -1,4 +1,4 @@
-# Lo que se esconde detrás de las apps que vacían cuentas en Bolivia
+# Lo que se esconde detrás de las estafas digitales en Bolivia
 
 Datos y cálculos del especial de [Con Chuwis](https://conchuwis.com) sobre las apps trampa que se anuncian en Bolivia, publicado en diciembre de 2026.
 
