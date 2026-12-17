@@ -1,0 +1,67 @@
+orden,que_hace,grupo,archivo,esta_en_playpraetor_2025,como_se_sabe,nota
+watch:video,Transmitir la pantalla en video,mirar,ka/kdh.java:84,no,leido,
+watch:webp,Enviar la pantalla como imágenes seguidas,mirar,ka/kdh.java:86,no,leido,Camino de respaldo cuando no hay video
+watch:nodes,Enviar el texto y los botones de lo que hay en pantalla,mirar,ka/kdh.java:88,no,leido,Tiene una variante v3. Sirve aunque una app no deje capturar la imagen
+nodes:refresh,Volver a leer lo que hay en pantalla,mirar,ka/higko.java:27,no,leido,
+watch:camera,Encender la cámara y transmitirla,mirar,ka/kdh.java:129,no,leido,
+camera:lens,Elegir la cámara delantera o la trasera,mirar,ka/kdh.java:136,no,leido,
+keyframe (orden 9),Pedir una imagen completa del video,mirar,com/pt9v28tsyk5u88/k9i1vp2a5dnk2z/Crg2qfzcqtvk6.java:26166,no,leido,"Orden numérica, sin nombre en el código"
+"puntero: apoyar, mover y levantar (órdenes 17, 18 y 19)","Tocar, deslizar y arrastrar a distancia",manejar,com/pt9v28tsyk5u88/k9i1vp2a5dnk2z/Crg2qfzcqtvk6.java:22546,no,leido,Tres órdenes numéricas contadas como una
+escribir texto (orden 8),"Escribir en el campo activo, y enviar",manejar,com/pt9v28tsyk5u88/k9i1vp2a5dnk2z/Crg2qfzcqtvk6.java:22681,no,leido,
+portapapeles (orden 25),Cambiar lo que está copiado,manejar,com/pt9v28tsyk5u88/k9i1vp2a5dnk2z/Crg2qfzcqtvk6.java:22602-22628,no,leido,
+pantalla siempre encendida (orden 11),Evitar que la pantalla se apague,manejar,com/pt9v28tsyk5u88/k9i1vp2a5dnk2z/Crg2qfzcqtvk6.java:23160,no,leido,
+apps:launch,Abrir una app,manejar,ka/pmw1g.java:1099,no,leido,
+app_guard:set,Mantener una app elegida al frente y reabrirla si la persona sale,manejar,ka/pmw1g.java:5371,no,leido,La app la elige el servidor
+app_guard:pause,Pausar lo anterior,manejar,ka/pmw1g.java:5359,no,leido,
+app_guard:status,Saber si está funcionando,manejar,ka/pmw1g.java:5362,no,leido,
+desbloquear (órdenes 6 y 20),Desbloquear el teléfono con el PIN o el patrón ya capturado,entrar,com/pt9v28tsyk5u88/k9i1vp2a5dnk2z/Crg2qfzcqtvk6.java:10714 y 20413,no,leido,Dos órdenes numéricas contadas como una
+falsa pantalla de bloqueo (orden 22),"Bloquear el teléfono y poner encima un bloqueo falso que pide el PIN, el patrón o la contraseña",engañar,"com/pt9v28tsyk5u88/k9i1vp2a5dnk2z/Crg2qfzcqtvk6.java:1465, 17960",no,leido,
+pedir la clave real (orden 27),Abrir la pantalla de Android que pide la clave del teléfono,engañar,com/pt9v28tsyk5u88/k9i1vp2a5dnk2z/ConfirmCredentialActivity.java,no,leido,
+overlay:show:black,Poner la pantalla en negro,tapar,ka/pmw1g.java:4913,no,leido,
+overlay:show:update,Poner una falsa actualización con el logo de la marca del teléfono,tapar,ka/pmw1g.java:4913,no,leido,22 marcas. Ver ratito_pantallas.csv
+overlay:show:maintenance,"Poner ""Mantenimiento del sistema""",tapar,ka/xa77hm0e.java:1741,no,leido,
+overlay:show:sync,"Poner ""Sincronización de datos""",tapar,ka/xa77hm0e.java:1736,no,leido,
+overlay:show:security,"Poner ""Comprobación de seguridad""",tapar,ka/xa77hm0e.java:1746,no,leido,
+overlay:show:face,Poner una falsa verificación del rostro,engañar,ka/pmw1g.java:4650,no,leido,
+overlay:show-spec,Poner un falso sensor de huella,engañar,ka/pmw1g.java:4135,no,leido,"Frontal, lateral o trasero"
+overlay:order,Cambiar cuál pantalla falsa queda arriba,tapar,ka/pmw1g.java:5011,no,leido,
+overlay:hide,Quitar las pantallas falsas,tapar,ka/pmw1g.java:4944,no,leido,
+overlay:status,Saber qué pantallas falsas están puestas,tapar,ka/pmw1g.java:5037,no,leido,
+overlay:mute,Silenciar el teléfono,ocultar,ka/pmw1g.java:5052,no,leido,"Apaga música, timbre, avisos, notificaciones y alarma"
+overlay:unmute,Devolver el sonido,ocultar,ka/pmw1g.java:5042,no,leido,
+"overlay:audio-volume, audio-muted y audio-vibration",Ajustar volumen y vibración,ocultar,ka/pmw1g.java:3963,no,leido,Tres órdenes contadas como una
+inject:sync,Recibir la lista de apps que hay que suplantar y la página falsa de cada una,engañar,ka/pmw1g.java:1528,no,leido,La lista y las páginas llegan del servidor. No están en el código
+inject:disarm,Retirar una de esas páginas,engañar,ka/pmw1g.java:1540,no,leido,
+reminder:show,Mostrar un aviso o una página falsa,engañar,ka/pmw1g.java:2698,no,leido,
+reminder:hide,Quitarlo,engañar,ka/pmw1g.java:2689,no,leido,
+reminder:status,Saber si está puesto,engañar,ka/pmw1g.java:2692,no,leido,
+apps:list,Enviar la lista de apps instaladas,llevarse datos,ka/pmw1g.java:1022,no,leido,
+apps:icon,Enviar el ícono de una app,llevarse datos,ka/pmw1g.java:1073,no,leido,
+SMS: estado,Saber qué chips hay y sus números,llevarse datos,ka/awnp9.java:164,no,leido,
+SMS: conversaciones,Enviar la lista de conversaciones,llevarse datos,ka/awnp9.java:783,no,leido,
+SMS: mensajes,Enviar los mensajes de una conversación,llevarse datos,ka/awnp9.java:229,no,leido,Hasta 500 por pedido
+SMS: enviar,Mandar un SMS desde el teléfono de la víctima,manejar,ka/awnp9.java:830,no,leido,"Es código que lo hace, no solo el permiso"
+"Archivos: carpetas, lista, datos y lectura",Recorrer y copiar los archivos del teléfono,llevarse datos,ka/bc69m.java:60-369,no,leido,Necesita el permiso de acceso a todos los archivos
+Archivos: poner imagen en la galería,Copiar una imagen del operador en la galería de la víctima,manejar,ka/bc69m.java:640-720,no,leido,Podría servir para pagar a un QR elegido por el operador. Es una inferencia
+Archivos: borrar esa imagen de la galería,Quitar la imagen que puso,ocultar,ka/bc69m.java:451-502,no,leido,
+install,Instalar otro programa,permisos,ka/kdh.java:127,no,leido,
+admin:uninstall_app,Desinstalar otra app,permisos,ka/pmw1g.java:5321,no,leido,
+admin:lock,Bloquear el teléfono,manejar,ka/pmw1g.java:5351,no,leido,
+admin:lock_biometric_off,Apagar la huella y el rostro de la pantalla de bloqueo,entrar,ka/pmw1g.java:5368,no,leido,Obliga a escribir la clave. Necesita ser administrador y en Android 14 o más nuevo no funciona. No toca la huella de la app del banco
+admin:lock_biometric_on,Devolver la huella y el rostro,entrar,ka/pmw1g.java:5365,no,leido,
+admin:activate,Pedir ser administrador del teléfono,permisos,ka/pmw1g.java:5324,no,leido,
+admin:open_accessibility,Abrir la pantalla de accesibilidad,permisos,ka/pmw1g.java:5348,no,leido,
+admin:anti_uninstall:on,Impedir que la persona lo borre,ocultar,ka/pmw1g.java:5356,no,leido,Viene encendido de fábrica
+admin:anti_uninstall:off,Dejar de impedirlo,ocultar,ka/pmw1g.java:5342,no,leido,
+admin:hide_app_icon,Esconder el ícono de la primera app,ocultar,ka/pmw1g.java:5345,no,leido,
+admin:show_app_icon,Mostrarlo otra vez,ocultar,ka/pmw1g.java:5330,no,leido,
+admin:self_uninstall,Borrarse a sí mismo,ocultar,ka/pmw1g.java:5327,no,leido,
+admin:revoke,Dar de baja el teléfono,ocultar,ka/pmw1g.java:5333,no,leido,
+admin:status,Saber si es administrador,permisos,ka/pmw1g.java:5336,no,leido,
+grant,"Conseguir un permiso tocando ""Permitir"" por la persona",permisos,ka/kdh.java:121,no,leido,
+grant-config,Cambiar qué permisos consigue solo,permisos,ka/kdh.java:113,no,leido,
+pedir la captura de pantalla (orden 7),Pedir otra vez el permiso de grabar la pantalla y aceptarlo solo,permisos,com/pt9v28tsyk5u88/k9i1vp2a5dnk2z/Crg2qfzcqtvk6.java:21709,no,leido,
+projection:off,Dejar de grabar la pantalla,mirar,ka/kdh.java:123,no,leido,
+wireless_adb,Encender la depuración inalámbrica de Android y conectarse a ella,permisos,ka/kdh.java:138,no,leido,"Da más poder que los permisos normales. Subórdenes: enable, status, pair y pair_code"
+accessibility_adb,Encender o reponer la accesibilidad por esa vía,permisos,ka/kdh.java:140,no,leido,"Subórdenes: enable, disable y status"
+telemetry:ping,Comprobar que el teléfono responde,conexión,ka/kdh.java:94,no,leido,

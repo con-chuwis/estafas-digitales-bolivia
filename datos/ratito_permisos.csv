@@ -1,0 +1,51 @@
+permiso,en_palabras,para_que_puede_usarse,gravedad,grupo,como_se_sabe
+android.permission.ACCESS_BACKGROUND_LOCATION,Ver la ubicación aunque la app no esté abierta,No hallamos código que la lea,baja,ubicación,no_hallado
+android.permission.ACCESS_COARSE_LOCATION,Ver la ubicación aproximada,No hallamos código que la lea,baja,ubicación,no_hallado
+android.permission.ACCESS_FINE_LOCATION,Ver la ubicación exacta,No hallamos código que la lea,baja,ubicación,no_hallado
+android.permission.ACCESS_NETWORK_STATE,Saber si hay internet y de qué tipo,Mantener la conexión con el operador,baja,conexión,leido
+android.permission.ACCESS_NOTIFICATION_POLICY,"Cambiar el modo ""No molestar""",Silenciar el teléfono,media,avisos y sonido,leido
+android.permission.ACCESS_WIFI_STATE,Ver el estado del wifi,Mantener la conexión con el operador,baja,conexión,leido
+android.permission.CALL_PHONE,Hacer llamadas,No hallamos código que llame,media,mensajes,no_hallado
+android.permission.CAMERA,Usar la cámara,Encender la cámara delantera o trasera y transmitirla,alta,cámara y micrófono,leido
+android.permission.CHANGE_NETWORK_STATE,Cambiar la conexión de red,Mantener la conexión con el operador,baja,conexión,inferido
+android.permission.CHANGE_WIFI_MULTICAST_STATE,Hablar con otros equipos del mismo wifi,Conectarse a la depuración inalámbrica del propio teléfono,baja,conexión,inferido
+android.permission.CHANGE_WIFI_STATE,Encender o apagar el wifi,Mantener la conexión con el operador,baja,conexión,inferido
+android.permission.DISABLE_KEYGUARD,Quitar el bloqueo de pantalla si no tiene clave,Ayudar a entrar al teléfono bloqueado,media,pantalla,inferido
+android.permission.FOREGROUND_SERVICE,Mantener un servicio en marcha,Seguir funcionando cuando la persona usa otra cosa,media,seguir activo,leido
+android.permission.FOREGROUND_SERVICE_CAMERA,Mantener en marcha la cámara,Transmitir la cámara,alta,cámara y micrófono,leido
+android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE,Mantener en marcha la conexión con otro equipo,Seguir funcionando,baja,seguir activo,inferido
+android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK,Mantener en marcha la reproducción de sonido,Reproduce un audio mudo para que el sistema no lo cierre,media,seguir activo,leido
+android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION,Mantener en marcha la captura de pantalla,Transmitir la pantalla,alta,pantalla,leido
+android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED,Mantener un servicio reservado al sistema,Seguir funcionando,baja,seguir activo,inferido
+android.permission.INTERNET,Conectarse a internet,Hablar con el servidor del operador,media,conexión,leido
+android.permission.MANAGE_EXTERNAL_STORAGE,Leer y cambiar todos los archivos,"Copiar fotos y documentos, y poner imágenes en la galería",alta,archivos,leido
+android.permission.MODIFY_AUDIO_SETTINGS,Cambiar el volumen,Silenciar el teléfono mientras se lo maneja,media,avisos y sonido,leido
+android.permission.PACKAGE_USAGE_STATS,Saber qué apps se usan y cuándo,Saber qué app está abierta,media,apps instaladas,inferido
+android.permission.POST_NOTIFICATIONS,Mostrar avisos,Mostrar avisos falsos,media,avisos y sonido,leido
+android.permission.QUERY_ALL_PACKAGES,Ver todas las apps instaladas,"Enviar la lista al operador, que elige cuáles atacar",alta,apps instaladas,leido
+android.permission.READ_CONTACTS,Leer los contactos,Pone nombre a los SMS que envía. No hallamos código que copie toda la agenda,media,datos personales,leido
+android.permission.READ_EXTERNAL_STORAGE,Leer archivos y fotos,Copiar fotos y documentos,alta,archivos,leido
+android.permission.READ_PHONE_NUMBERS,Leer el número de teléfono,Enviar el número de cada chip,media,datos personales,leido
+android.permission.READ_PHONE_STATE,Leer datos de la línea,Saber la empresa de telefonía y el número,media,datos personales,leido
+android.permission.READ_SMS,Leer los SMS,"Enviar las conversaciones al operador, con los códigos del banco",alta,mensajes,leido
+android.permission.RECEIVE_BOOT_COMPLETED,Arrancar al encender el teléfono,Volver a funcionar después de un reinicio,alta,seguir activo,leido
+android.permission.RECEIVE_SMS,Recibir los SMS cuando llegan,Pide el permiso. No hallamos un receptor declarado: los lee de la bandeja,alta,mensajes,no_hallado
+android.permission.RECORD_AUDIO,Usar el micrófono,Pide el permiso. No hallamos código que grabe,media,cámara y micrófono,no_hallado
+android.permission.REQUEST_DELETE_PACKAGES,Pedir que se borre una app,Borrar otras apps o borrarse a sí mismo,media,apps instaladas,leido
+android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS,Pedir que no se lo cierre para ahorrar batería,Seguir funcionando,media,seguir activo,leido
+android.permission.REQUEST_INSTALL_PACKAGES,Instalar otras apps,Instalar más programas a pedido del operador,alta,apps instaladas,leido
+android.permission.SCHEDULE_EXACT_ALARM,Poner alarmas exactas,Despertarse cada cierto tiempo,baja,seguir activo,leido
+android.permission.SEND_SMS,Enviar mensajes de texto,El código sí los envía cuando el operador lo ordena,alta,mensajes,leido
+android.permission.SYSTEM_ALERT_WINDOW,Dibujar encima de otras apps,Poner pantallas falsas,alta,pantalla,leido
+android.permission.TURN_SCREEN_ON,Encender la pantalla,Encenderla a distancia,alta,pantalla,leido
+android.permission.USE_EXACT_ALARM,Poner alarmas exactas,Despertarse cada cierto tiempo,baja,seguir activo,leido
+android.permission.USE_FULL_SCREEN_INTENT,Abrirse a pantalla completa,Aparecer aunque el teléfono esté bloqueado,media,pantalla,inferido
+android.permission.VIBRATE,Hacer vibrar el teléfono,Sin riesgo por sí solo,baja,avisos y sonido,inferido
+android.permission.WAKE_LOCK,Evitar que el teléfono se duerma,Seguir funcionando,media,seguir activo,leido
+android.permission.WRITE_CONTACTS,Cambiar los contactos,No hallamos código que lo haga,media,datos personales,no_hallado
+android.permission.WRITE_EXTERNAL_STORAGE,Guardar archivos,Poner archivos e imágenes en el teléfono,media,archivos,leido
+android.permission.WRITE_SECURE_SETTINGS,Cambiar ajustes protegidos,Android no lo concede a apps normales. El programa intenta dárselo por la depuración inalámbrica,alta,pantalla,leido
+android.permission.WRITE_SETTINGS,Cambiar ajustes del teléfono,Evitar que la pantalla se apague,media,pantalla,leido
+com.google.android.gms.permission.AD_ID,Leer el identificador de publicidad,Relacionar el teléfono con el anuncio,baja,datos personales,inferido
+com.vabsr.bcqvncu5gawdt.@FFFFFFFF,Permiso propio de la app,No da acceso a nada,baja,interno,leido
+com.vabsr.bcqvncu5gawdt.permission.INTERNAL_MESH_FUSE,Permiso propio de la app,Avisos entre sus propias partes,baja,interno,leido

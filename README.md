@@ -1,8 +1,10 @@
-# La red que se esconde detrás de las estafas digitales en Bolivia
+# Lo que se esconde detrás de las apps que vacían cuentas en Bolivia
 
 Datos y cálculos del especial de [Con Chuwis](https://conchuwis.com) sobre las apps trampa que se anuncian en Bolivia, publicado en diciembre de 2026.
 
-Abrimos una app que se anunciaba en Facebook con el nombre de Xuper TV, grabamos su instalación en un teléfono simulado y leímos su código. Aquí están las tablas que salieron de ese trabajo, las de los anuncios y páginas que la reparten, los relatos de las víctimas publicados en la prensa y las medidas que tomaron otros países.
+Abrimos dos apps. La primera es **Ratito**, que una víctima nos señaló y de la que nos pasó el enlace. La segunda es una falsa **Xuper TV**, que se anunciaba en Facebook. Grabamos su instalación en un teléfono simulado y leímos su código. Son programas distintos y no está probado que sean del mismo grupo.
+
+Aquí están las tablas que salieron de ese trabajo, 24 capturas con su huella digital, los anuncios y las páginas que reparten estas apps, los relatos publicados en Bolivia y las medidas que tomaron otros países. Cómo se hizo cada cosa está en [`METODO.md`](METODO.md).
 
 ## Antes de usar
 
@@ -10,25 +12,34 @@ Abrimos una app que se anunciaba en Facebook con el nombre de Xuper TV, grabamos
 - **Las apps no se comparten.** `datos/muestras_apk.csv` trae sus huellas SHA-256, para reconocerlas.
 - **No hay nombres de víctimas** ni de las personas que recibieron el dinero.
 - **Leer un código no es ver un robo.** Las tablas dicen qué se vio (`visto`), qué está en el código (`leido`) y qué no se encontró (`no_hallado`).
-- No está probado que esta app haya vaciado una cuenta en Bolivia.
+- No está probado que una de estas dos apps haya vaciado una cuenta en particular. Haría falta la pericia de un celular.
 
 ## Qué hay
 
+- [`datos/`](datos): las tablas.
+- [`evidencias/`](evidencias): las capturas y su registro, [`evidencias.csv`](evidencias/evidencias.csv), que dice qué prueba cada una y qué no.
+- [`analisis/`](analisis) y [`pruebas/`](pruebas): los cálculos y las comprobaciones.
+
 | Tabla | Qué es | Filas |
 |---|---|---|
+| [`ratito_permisos.csv`](datos/ratito_permisos.csv) | Permisos que pide el segundo programa de Ratito, en palabras comunes | 50 |
+| [`ratito_funciones.csv`](datos/ratito_funciones.csv) | Funciones de Ratito que se pueden usar a distancia | 66 |
+| [`ratito_pantallas.csv`](datos/ratito_pantallas.csv) | Pantallas falsas de Ratito, con su texto | 15 |
+| [`ratito_relato_y_codigo.csv`](datos/ratito_relato_y_codigo.csv) | Lo que contaron las víctimas frente a lo que hay en el código de Ratito | 19 |
+| [`centrales.csv`](datos/centrales.csv) | Servidores desde donde se manejan los programas, según registros públicos | 4 |
+| [`muestras_apk.csv`](datos/muestras_apk.csv) | Huellas digitales de las apps analizadas | 8 |
+| [`dominios.csv`](datos/dominios.csv) | Direcciones de las páginas trampa, con su fecha de registro | 64 |
 | [`anuncios.csv`](datos/anuncios.csv) | Anuncios activos en Bolivia con el nombre Xuper TV, uno por fila (16-dic-2026, 12:28) | 72 |
 | [`anuncios_manana.csv`](datos/anuncios_manana.csv) | Conteo por página de la mañana del mismo día | 6 |
-| [`dominios.csv`](datos/dominios.csv) | Direcciones de las páginas trampa, con su fecha de registro | 64 |
-| [`muestras_apk.csv`](datos/muestras_apk.csv) | Huellas digitales de las apps analizadas | 6 |
-| [`permisos.csv`](datos/permisos.csv) | Permisos que pide el programa, en palabras comunes | 59 |
-| [`ordenes.csv`](datos/ordenes.csv) | Órdenes que el programa entiende a distancia | 56 |
-| [`pantallas_falsas.csv`](datos/pantallas_falsas.csv) | Pantallas falsas que trae, con su texto y traducción | 29 |
-| [`apps_vigiladas.csv`](datos/apps_vigiladas.csv) | Apps que el código nombra | 23 |
-| [`pistas_autoria.csv`](datos/pistas_autoria.csv) | Pistas sobre quién hizo el programa, con su otra explicación posible | 19 |
-| [`relato_y_codigo.csv`](datos/relato_y_codigo.csv) | Lo que contaron las víctimas frente a lo que hay en el código | 18 |
-| [`casos_ola.csv`](datos/casos_ola.csv) | Relatos de cuentas vaciadas publicados en la prensa, sin nombres | 28 |
+| [`xuper_permisos.csv`](datos/xuper_permisos.csv) | Permisos que pide la falsa Xuper TV | 59 |
+| [`xuper_ordenes.csv`](datos/xuper_ordenes.csv) | Órdenes que la falsa Xuper TV entiende a distancia | 56 |
+| [`xuper_pantallas.csv`](datos/xuper_pantallas.csv) | Pantallas falsas de Xuper TV, con su texto y traducción | 29 |
+| [`xuper_apps_vigiladas.csv`](datos/xuper_apps_vigiladas.csv) | Apps que nombra el código de Xuper TV | 23 |
+| [`xuper_pistas.csv`](datos/xuper_pistas.csv) | Pistas sobre quién hizo la falsa Xuper TV, con su otra explicación posible | 19 |
+| [`xuper_relato_y_codigo.csv`](datos/xuper_relato_y_codigo.csv) | Lo que contaron las víctimas frente al código de Xuper TV | 18 |
+| [`casos_ola.csv`](datos/casos_ola.csv) | Relatos de cuentas vaciadas publicados en Bolivia, sin nombres | 28 |
 | [`casos_ola_ruta.csv`](datos/casos_ola_ruta.csv) | Transferencias y destinos de los mismos relatos | 28 |
-| [`cronologia.csv`](datos/cronologia.csv) | Hechos de la ola en Bolivia | 24 |
+| [`cronologia.csv`](datos/cronologia.csv) | Hechos de la ola en Bolivia | 26 |
 | [`ia_evidencias.csv`](datos/ia_evidencias.csv) | Evidencia a favor y en contra de que la inteligencia artificial facilite estas apps | 30 |
 | [`linea_kits.csv`](datos/linea_kits.csv) | Programas parecidos desde 2022 | 13 |
 | [`incidentes_mundiales.csv`](datos/incidentes_mundiales.csv) | Grandes robos digitales, para comparar | 11 |
@@ -56,4 +67,4 @@ python3 pruebas/comprobar.py    # revisa tablas, direcciones desactivadas y dicc
 
 ## Licencia
 
-Datos y textos, [CC BY 4.0](LICENSE-datos.md). Código, [MIT](LICENSE). Si encuentras un error, abre un *issue*.
+Datos y textos, [CC BY 4.0](LICENSE-datos.md). Código, [MIT](LICENSE). Las capturas de apps y páginas pertenecen a sus autores y se reproducen como evidencia. Si encuentras un error, abre un *issue*.

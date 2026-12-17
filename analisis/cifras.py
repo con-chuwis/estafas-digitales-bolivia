@@ -8,7 +8,7 @@ casos = lee("casos_ola"); montos = sorted(float(r["monto_bs"]) for r in casos if
 an, man, dom = lee("anuncios"), lee("anuncios_manana"), lee("dominios")
 pag = list({r["id_pagina"]: r for r in an}.values()); con_fecha = [r["pagina_creada"] for r in pag if r["pagina_creada"].endswith("UTC")]
 ratito = [r for r in dom if r["familia"] == "Ratito"]
-ordenes = lee("ordenes")
+ordenes = lee("xuper_ordenes"); rp = lee("ratito_permisos")
 C = {
  "relatos publicados": (len(casos), 28), "relatos con monto": (len(montos), 21),
  "suma en bolivianos": (sum(montos), 1209796), "mediana en bolivianos": (st.median(montos), 56169),
@@ -19,8 +19,10 @@ C = {
  "anuncios contados en la mañana": (sum(int(r["anuncios_activos"]) for r in man), 153),
  "direcciones de la familia de Ratito": (len(ratito), 57), "que respondían el 16 de diciembre": (sum(r["estado_hoy"].startswith("responde 200") for r in ratito), 42),
  "registradas el 12 de diciembre": (sum(r["registro"] == "2026-12-12" for r in dom), 15),
- "permisos del programa": (len(lee("permisos")), 59), "órdenes del programa": (len(ordenes), 56),
- "órdenes que ya tenía PlayPraetor": (sum(r["esta_en_playpraetor_2025"].startswith("si") for r in ordenes), 51),
+ "Ratito, permisos": (len(rp), 50), "Ratito, funciones a distancia": (len(lee("ratito_funciones")), 66),
+ "Ratito, páginas con la misma pareja de servidores que la central": (sum(r["servidores_de_nombres"] == "emma/randall" for r in ratito), 23),
+ "Xuper TV, permisos": (len(lee("xuper_permisos")), 59), "Xuper TV, órdenes": (len(ordenes), 56),
+ "Xuper TV, órdenes que ya tenía PlayPraetor": (sum(r["esta_en_playpraetor_2025"].startswith("si") for r in ordenes), 51),
 }
 mal = 0
 for k, (v, p) in C.items():

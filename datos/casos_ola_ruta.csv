@@ -1,6 +1,6 @@
 id,montos_por_transferencia,destinos,lugar_destino,banco_destino,encaja_con_control_del_celular,dice_que_instalo_app,dice_que_no_instalo_ni_abrio_enlaces,nota
 C024,1000,1,Santa Cruz,otro banco,si,si,no,El titular vive en Santa Cruz; se pidió congelar la cuenta
-C019,1170,1,,no_dice,si,si,no,La víctima publicó los datos de la cuenta receptora
+C019,1170,1,,no_dice,si,si,no,El comprobante muestra un banco distinto al de origen
 C020,1135,1,,otra billetera o la misma,si,si,no,Salió por un QR desde la billetera
 C021,,,,no_dice,si,si,no,
 C008,,,,no_dice,si,no_dice,no,

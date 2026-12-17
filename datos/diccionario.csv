@@ -1,4 +1,63 @@
 tabla,columna,que_es
+ratito_permisos,permiso,Nombre técnico
+ratito_permisos,en_palabras,Qué permite
+ratito_permisos,para_que_puede_usarse,Para qué puede usarse
+ratito_permisos,gravedad,"alta, media o baja, a nuestro criterio"
+ratito_permisos,grupo,Grupo
+ratito_permisos,como_se_sabe,"visto (grabado), leido (en el código) o no_hallado"
+ratito_funciones,orden,Nombre de la orden en el código
+ratito_funciones,que_hace,Qué hace
+ratito_funciones,grupo,Grupo
+ratito_funciones,archivo,Archivo del programa donde está
+ratito_funciones,esta_en_playpraetor_2025,Si Cleafy la publicó para PlayPraetor en 2025
+ratito_funciones,como_se_sabe,"visto (grabado), leido (en el código) o no_hallado"
+ratito_funciones,nota,Aclaración
+ratito_pantallas,archivo,Archivo del programa donde está
+ratito_pantallas,imita,Qué imita
+ratito_pantallas,idioma_visible,Idioma de la pantalla
+ratito_pantallas,idioma_comentarios,Idioma de las notas internas
+ratito_pantallas,texto_visible,Texto que ve la víctima
+ratito_pantallas,traduccion,Traducción
+ratito_pantallas,captura_dato,Qué dato busca
+ratito_pantallas,nota,Aclaración
+ratito_relato_y_codigo,lo_que_contaron,Qué contaron
+ratito_relato_y_codigo,casos,Relatos que lo cuentan
+ratito_relato_y_codigo,n_casos,Cuántos son
+ratito_relato_y_codigo,lo_que_hay_en_el_codigo,Qué hay en el programa
+ratito_relato_y_codigo,archivo,Archivo del programa donde está
+ratito_relato_y_codigo,como_se_sabe,"visto (grabado), leido (en el código) o no_hallado"
+ratito_relato_y_codigo,coincide,"si, parcial o no"
+ratito_relato_y_codigo,nota,Aclaración
+centrales,dominio,"Dirección, desactivada"
+centrales,programa,Programa al que pertenece
+centrales,registro,Día en que se registró
+centrales,registrador,Empresa que la vendió
+centrales,servidores_de_nombres,Pareja de servidores de Cloudflare
+centrales,donde_esta,"Dónde está la máquina, según el registro público"
+centrales,que_se_vio,Qué se vio sin entrar
+centrales,evidencia,En qué se apoya
+muestras_apk,archivo,Archivo del programa donde está
+muestras_apk,papel,Para qué sirve en la cadena
+muestras_apk,sha256,Huella digital del archivo
+muestras_apk,bytes,Tamaño
+muestras_apk,campaña,Número de vendedor
+muestras_apk,que_es,Qué es
+dominios,dominio,"Dirección, desactivada"
+dominios,registro,Día en que se registró
+dominios,registrador,Empresa que la vendió
+dominios,marca,Nombre que muestra la página
+dominios,familia,Familia del programa o de las páginas
+dominios,papel,Para qué sirve en la cadena
+dominios,servidores_de_nombres,Pareja de servidores de Cloudflare
+dominios,visitado,Si se abrió la página
+dominios,evidencia,En qué se apoya
+dominios,nivel,"A, documento o dato primario o evidencia propia; B, prensa o empresa que cita; C, indicio"
+dominios,registro_hora_utc,Hora exacta del registro (UTC)
+dominios,estado_hoy,Si respondía el 16 de diciembre
+dominios,titulo,Título de la página o del anuncio
+dominios,google_bloquea,Si Chrome mostraba una advertencia
+dominios,primera_vez,Primera copia pública conocida
+dominios,fuente,Quién lo publicó
 anuncios,id_biblioteca,Identificador del anuncio en la Biblioteca de Meta
 anuncios,pagina,Página de Facebook que lo publica
 anuncios,inicio,Día en que empezó el anuncio
@@ -31,71 +90,49 @@ anuncios_manana,termina_en,Página a la que llega
 anuncios_manana,agente,"Número de vendedor, si se conoce el destino final"
 anuncios_manana,estado_del_ejemplo_12h40,Qué pasó con el ejemplo dos horas después
 anuncios_manana,nota,Aclaración
-dominios,dominio,"Dirección, desactivada"
-dominios,registro,Día en que se registró
-dominios,registrador,Empresa que la vendió
-dominios,marca,Nombre que muestra la página
-dominios,familia,Familia del programa o de las páginas
-dominios,papel,Para qué sirve en la cadena
-dominios,servidores_de_nombres,Pareja de servidores de Cloudflare
-dominios,visitado,Si se abrió la página
-dominios,evidencia,En qué se apoya
-dominios,nivel,"A, documento o dato primario o evidencia propia; B, prensa o empresa que cita; C, indicio"
-dominios,registro_hora_utc,Hora exacta del registro (UTC)
-dominios,estado_hoy,Si respondía el 16 de diciembre
-dominios,titulo,Título de la página o del anuncio
-dominios,google_bloquea,Si Chrome mostraba una advertencia
-dominios,primera_vez,Primera copia pública conocida
-dominios,fuente,Quién lo publicó
-muestras_apk,archivo,Archivo del programa donde está
-muestras_apk,papel,Para qué sirve en la cadena
-muestras_apk,sha256,Huella digital del archivo
-muestras_apk,bytes,Tamaño
-muestras_apk,campaña,Número de vendedor
-muestras_apk,que_es,Qué es
-permisos,permiso,Nombre técnico
-permisos,en_palabras,Qué permite
-permisos,para_que_puede_usarse,Para qué puede usarse
-permisos,gravedad,"alta, media o baja, a nuestro criterio"
-permisos,grupo,Grupo
-permisos,como_se_sabe,"visto (grabado), leido (en el código) o no_hallado"
-ordenes,orden,Nombre de la orden en el código
-ordenes,que_hace,Qué hace
-ordenes,grupo,Grupo
-ordenes,archivo,Archivo del programa donde está
-ordenes,esta_en_playpraetor_2025,Si Cleafy la publicó para PlayPraetor en 2025
-ordenes,como_se_sabe,"visto (grabado), leido (en el código) o no_hallado"
-ordenes,nota,Aclaración
-pantallas_falsas,archivo,Archivo del programa donde está
-pantallas_falsas,imita,Qué imita
-pantallas_falsas,idioma_visible,Idioma de la pantalla
-pantallas_falsas,idioma_comentarios,Idioma de las notas internas
-pantallas_falsas,texto_visible,Texto que ve la víctima
-pantallas_falsas,traduccion,Traducción
-pantallas_falsas,captura_dato,Qué dato busca
-pantallas_falsas,nota,Aclaración
-apps_vigiladas,app,App
-apps_vigiladas,paquete,Nombre técnico de la app
-apps_vigiladas,tipo,Clase
-apps_vigiladas,que_hace_el_codigo,Qué hace el programa con ella
-apps_vigiladas,origen_de_la_lista,Si viene en el código o la manda el servidor
-apps_vigiladas,archivo,Archivo del programa donde está
-apps_vigiladas,como_se_sabe,"visto (grabado), leido (en el código) o no_hallado"
-apps_vigiladas,nota,Aclaración
-pistas_autoria,pista,Pista
-pistas_autoria,que_se_observa,Qué se observa
-pistas_autoria,que_sugiere,Qué sugiere
-pistas_autoria,otra_explicacion,Qué más podría explicarla
-pistas_autoria,fuerza,"alta, media o baja, a nuestro criterio"
-pistas_autoria,archivo,Archivo del programa donde está
-relato_y_codigo,lo_que_contaron,Qué contaron
-relato_y_codigo,casos,Relatos que lo cuentan
-relato_y_codigo,n_casos,Cuántos son
-relato_y_codigo,lo_que_hay_en_el_codigo,Qué hay en el programa
-relato_y_codigo,archivo,Archivo del programa donde está
-relato_y_codigo,como_se_sabe,"visto (grabado), leido (en el código) o no_hallado"
-relato_y_codigo,coincide,"si, parcial o no"
-relato_y_codigo,nota,Aclaración
+xuper_permisos,permiso,Nombre técnico
+xuper_permisos,en_palabras,Qué permite
+xuper_permisos,para_que_puede_usarse,Para qué puede usarse
+xuper_permisos,gravedad,"alta, media o baja, a nuestro criterio"
+xuper_permisos,grupo,Grupo
+xuper_permisos,como_se_sabe,"visto (grabado), leido (en el código) o no_hallado"
+xuper_ordenes,orden,Nombre de la orden en el código
+xuper_ordenes,que_hace,Qué hace
+xuper_ordenes,grupo,Grupo
+xuper_ordenes,archivo,Archivo del programa donde está
+xuper_ordenes,esta_en_playpraetor_2025,Si Cleafy la publicó para PlayPraetor en 2025
+xuper_ordenes,como_se_sabe,"visto (grabado), leido (en el código) o no_hallado"
+xuper_ordenes,nota,Aclaración
+xuper_pantallas,archivo,Archivo del programa donde está
+xuper_pantallas,imita,Qué imita
+xuper_pantallas,idioma_visible,Idioma de la pantalla
+xuper_pantallas,idioma_comentarios,Idioma de las notas internas
+xuper_pantallas,texto_visible,Texto que ve la víctima
+xuper_pantallas,traduccion,Traducción
+xuper_pantallas,captura_dato,Qué dato busca
+xuper_pantallas,nota,Aclaración
+xuper_apps_vigiladas,app,App
+xuper_apps_vigiladas,paquete,Nombre técnico de la app
+xuper_apps_vigiladas,tipo,Clase
+xuper_apps_vigiladas,que_hace_el_codigo,Qué hace el programa con ella
+xuper_apps_vigiladas,origen_de_la_lista,Si viene en el código o la manda el servidor
+xuper_apps_vigiladas,archivo,Archivo del programa donde está
+xuper_apps_vigiladas,como_se_sabe,"visto (grabado), leido (en el código) o no_hallado"
+xuper_apps_vigiladas,nota,Aclaración
+xuper_pistas,pista,Pista
+xuper_pistas,que_se_observa,Qué se observa
+xuper_pistas,que_sugiere,Qué sugiere
+xuper_pistas,otra_explicacion,Qué más podría explicarla
+xuper_pistas,fuerza,"alta, media o baja, a nuestro criterio"
+xuper_pistas,archivo,Archivo del programa donde está
+xuper_relato_y_codigo,lo_que_contaron,Qué contaron
+xuper_relato_y_codigo,casos,Relatos que lo cuentan
+xuper_relato_y_codigo,n_casos,Cuántos son
+xuper_relato_y_codigo,lo_que_hay_en_el_codigo,Qué hay en el programa
+xuper_relato_y_codigo,archivo,Archivo del programa donde está
+xuper_relato_y_codigo,como_se_sabe,"visto (grabado), leido (en el código) o no_hallado"
+xuper_relato_y_codigo,coincide,"si, parcial o no"
+xuper_relato_y_codigo,nota,Aclaración
 casos_ola,id,"Identificador del relato, igual en casos_ola y casos_ola_ruta"
 casos_ola,fecha_hecho,Cuándo ocurrió
 casos_ola,fecha_publicacion,Cuándo se publicó
@@ -177,3 +214,16 @@ normas,texto_textual,Texto de la norma
 normas,que_implica,"Qué implica, en nuestra lectura"
 normas,vigente,Si está vigente
 normas,url,Enlace a la fuente
+evidencias,id,Identificador
+evidencias,titulo,Qué muestra
+evidencias,tipo,Clase de evidencia
+evidencias,archivo,"Imagen en este repositorio, si la hay"
+evidencias,sha256_imagen,Huella de la imagen publicada
+evidencias,sha256_original,Huella del original sin recortar ni tapar
+evidencias,fecha_captura,"Cuándo se capturó, hora boliviana"
+evidencias,herramienta,Con qué
+evidencias,url_desactivada,"Dirección, desactivada"
+evidencias,copia_wayback,"Copia en Internet Archive, desactivada"
+evidencias,que_prueba,Qué prueba
+evidencias,que_no_prueba,Qué no prueba
+evidencias,nota,Aclaración
