@@ -4,11 +4,11 @@ Datos y cálculos del especial de [Con Chuwis](https://conchuwis.com) sobre las 
 
 Abrimos dos apps. La primera es **Ratito**, que una víctima nos señaló y de la que nos pasó el enlace. La segunda es una falsa **Xuper TV**, que se anunciaba en Facebook. Grabamos su instalación en un teléfono simulado y leímos su código. Son programas distintos y no está probado que sean del mismo grupo.
 
-Aquí están las tablas que salieron de ese trabajo, 24 capturas con su huella digital, los anuncios y las páginas que reparten estas apps, los relatos publicados en Bolivia y las medidas que tomaron otros países. Cómo se hizo cada cosa está en [`METODO.md`](METODO.md).
+Aquí están las tablas que salieron de ese trabajo, 25 capturas con su huella digital, los anuncios y las páginas que reparten estas apps, los relatos publicados en Bolivia y las medidas que tomaron otros países. Cómo se hizo cada cosa está en [`METODO.md`](METODO.md).
 
 ## Antes de usar
 
-- **Las direcciones están desactivadas** (`sitio[.]com`, `hxxps`). Son peligrosas. No las visites.
+- **Las direcciones están desactivadas** (`sitio[.]com`, `hxxps`). Son peligrosas. No las visites. Lo que sigue a la barra va tapado con un número, porque puede llevar a la app. El mismo número es el mismo enlace.
 - **Las apps no se comparten.** `datos/muestras_apk.csv` trae sus huellas SHA-256, para reconocerlas.
 - **No hay nombres de víctimas** ni de las personas que recibieron el dinero.
 - **Leer un código no es ver un robo.** Las tablas dicen qué se vio (`visto`), qué está en el código (`leido`) y qué no se encontró (`no_hallado`).
@@ -24,7 +24,7 @@ Aquí están las tablas que salieron de ese trabajo, 24 capturas con su huella d
 |---|---|---|
 | [`ratito_permisos.csv`](datos/ratito_permisos.csv) | Permisos que pide el segundo programa de Ratito, en palabras comunes | 50 |
 | [`ratito_funciones.csv`](datos/ratito_funciones.csv) | Funciones de Ratito que se pueden usar a distancia | 66 |
-| [`ratito_pantallas.csv`](datos/ratito_pantallas.csv) | Pantallas falsas de Ratito, con su texto | 15 |
+| [`ratito_pantallas.csv`](datos/ratito_pantallas.csv) | Pantallas falsas de Ratito, con su texto | 16 |
 | [`ratito_relato_y_codigo.csv`](datos/ratito_relato_y_codigo.csv) | Lo que contaron las víctimas frente a lo que hay en el código de Ratito | 19 |
 | [`centrales.csv`](datos/centrales.csv) | Servidores desde donde se manejan los programas, según registros públicos | 4 |
 | [`muestras_apk.csv`](datos/muestras_apk.csv) | Huellas digitales de las apps analizadas | 8 |
